@@ -1,8 +1,12 @@
 ## Fonts
-Font para títulos y encabezados: [Eczar](https://fonts.google.com/specimen/Eczar?preview.text=T%C3%ADtulos&preview.text_type=custom&preview.layout=row&thickness=7#standard-styles)
+### Font para títulos y encabezados: [Eczar](https://fonts.google.com/specimen/Eczar?preview.text=T%C3%ADtulos&preview.text_type=custom&preview.layout=row&thickness=7#standard-styles)
+
+![Font Eczar](https://cdn.discordapp.com/attachments/898199804948123738/915191499166208010/unknown.png)
 ![Font Eczar](https://cdn.discordapp.com/attachments/898199804948123738/915190802987245578/unknown.png)
 
-Font para párrafos y textos explicativos: [Open Sans](https://fonts.google.com/specimen/Eczar?preview.text=T%C3%ADtulos&preview.text_type=custom&preview.layout=row&thickness=7#standard-styles)
+### Font para párrafos y textos explicativos: [Open Sans](https://fonts.google.com/specimen/Eczar?preview.text=T%C3%ADtulos&preview.text_type=custom&preview.layout=row&thickness=7#standard-styles)
+
+![Font Open Sans](https://cdn.discordapp.com/attachments/898199804948123738/915191792167706634/unknown.png)
 ![Font Open Sans](https://cdn.discordapp.com/attachments/898199804948123738/915190622170800158/unknown.png)
 
 

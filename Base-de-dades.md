@@ -1,1 +1,0 @@
-![Base de dades](https://cdn.discordapp.com/attachments/898199804948123738/915552783661404210/BBDD.png)

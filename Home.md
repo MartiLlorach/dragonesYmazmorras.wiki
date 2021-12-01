@@ -2,7 +2,7 @@ Dragones y mazmorras wiki!
 
 [Diagrama de flujo](https://github.com/MartiLlorach/dragonesYmazmorras/wiki/Diagrama-de-flujo)
 
-[Base de dades](https://github.com/MartiLlorach/dragonesYmazmorras/wiki/Base-de-dades)
+[Base de datos](https://github.com/MartiLlorach/dragonesYmazmorras/wiki/Base-de-datos)
 
 [Wireframes](https://github.com/MartiLlorach/dragonesYmazmorras/wiki/Wireframes)
 

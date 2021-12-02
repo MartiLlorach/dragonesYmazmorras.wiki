@@ -1,1 +1,1 @@
-![Base de datos](https://cdn.discordapp.com/attachments/915660171928305695/915884334974640178/BBDD.png)
+![Base de datos](https://cdn.discordapp.com/attachments/915660171928305695/915955639937822820/BBDD.png)

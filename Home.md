@@ -8,37 +8,37 @@ Dragones y mazmorras wiki!
 
 [Fonts y Paleta de colores](https://github.com/MartiLlorach/dragonesYmazmorras/wiki/Fonts-y-Paleta-de-colores)
 
-# **ACCES KEYS:**
-## **Página Inicio:**
+## **ACCES KEYS:**
+### **Página Inicio:**
 - Entrar: E
 - Crear cuenta: C
 
-## **Encabezado:**
+### **Encabezado:**
 - Tablero: H
 - Menú usuario: U
 - Cerrar sesión: S
 
-## **Tablero:**
+### **Tablero:**
 - Listar fichas: L
 - Crear ficha: C
 - Testear ficha: T
 
-## **Crear ficha:**
+### **Crear ficha:**
 - Aceptar (siguiente formulario): A
 - Cancelar (retroceder en el formulario): C
 
-## **Crear cuenta:**
+### **Crear cuenta:**
 - Salir: S
 - Registrarse: R
 
-## **Listado de fichas:**
+### **Listado de fichas:**
 - Alternar entre las fichas para visualizar: V
 - Alternar entre las fichas para eliminar: E
 
-## **Ver ficha:**
+### **Ver ficha:**
 - Imprimir en PDF: I
 
-## **Testeo de ficha:**
+### **Testeo de ficha:**
 - Testear fuerza: F
 - Testear destreza: D
 - Testear constitución: C
